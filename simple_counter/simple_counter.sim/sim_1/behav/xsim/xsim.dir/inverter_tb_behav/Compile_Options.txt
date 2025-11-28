@@ -1,0 +1,1 @@
+-wto "42abaddc48cd43839add01dea918377b" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "inverter_tb_behav" "xil_defaultlib.inverter_tb" -log "elaborate.log" 
